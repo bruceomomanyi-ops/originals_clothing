@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Originals</title>
+    <link rel="stylesheet" href="styles.css">
+     <!-- Favicon --> 
+  <link rel="icon" type="image/jpeg" href="logo image/Originals.jpeg">
+</head>
+<body>
+
+<!-- ========================= -->
+<!-- CHANGE WHATSAPP NUMBER -->
+<!-- ========================= -->
+<script>
+    const WHATSAPP_NUMBER = "254712345678"; // ← CHANGE THIS ONLY
+</script>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="navbar__container">
+        <img src="logo image/Originals.jpeg" width="80" alt="Originals Logo">
+        <div class="navbar__toggle" id="mobile-menu">
+            <span class="bar"></span>
+             <span class="bar"></span>
+              <span class="bar"></span>
+        </div>
+        <ul class="navbar__menu">
+            <li class="navbar__item"><a href="index.html" class="navbar__links">Home</a></li>
+            <li class="navbar__item"><a href="clothing.html" class="navbar__links">Clothing</a></li>
+            <li class="navbar__item"><a href="contacts.html" class="navbar__links">Contacts</a></li>
+            <li class="navbar__btn"><a href="shop.html" class="button">Shop</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- CLOTHING PAGE -->
+<div class="clothing-page">
+    <div class="services__container">
+
+        <a class="product-card"
+           href="#"
+           onclick="sendWhatsApp('Originals White T-Shirt - KES 999')">
+            <img src="logo image/Whiteshirt .jpeg" width="200">
+            <p>Originals White T-Shirt<br>KES 999</p>
+        </a>
+
+        <a class="product-card"
+           href="#"
+           onclick="sendWhatsApp('Originals Black T-Shirt - KES 999')">
+            <img src="logo image/Blackshirt.jpeg" width="200">
+            <p>Originals Black T-Shirt<br>KES 999</p>
+        </a>
+
+        <a class="product-card"
+           href="#"
+           onclick="sendWhatsApp('Originals Black Hoodie - KES 1,099')">
+            <img src="logo image/Blackhoodie.jpeg" width="200">
+            <p>Originals Black Hoodie<br>KES 1,099</p>
+        </a>
+
+        <a class="product-card"
+           href="#"
+           onclick="sendWhatsApp('Originals Beanie - KES 450')">
+            <img src="logo image/Blackmarvin.jpeg" width="200">
+            <p>Originals Beanie<br>KES 450</p>
+        </a>
+
+    </div>
+</div>
+
+<script>
+    function sendWhatsApp(product) {
+        const message = `Hello, I am interested in: ${product}`;
+        const url = `https://wa.me/${254723339330}?text=${encodeURIComponent(message)}`;
+        window.open(url, "_blank");
+    }
+</script>
+<script src="app.js"></script>
+</body>
+</html>
